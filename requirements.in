@@ -3,7 +3,7 @@
 # Vercel installs requirements.txt; never add pyproject.toml (Vercel reads it as the dependency manifest).
 fastapi==0.162.5
 uvicorn==0.54.0
-httpx==0.28.1
+httpx==0.29.0
 python-dotenv==1.2.4
 connectrpc==0.13.0
 protobuf-py==0.6.0
