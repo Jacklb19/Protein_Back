@@ -2,7 +2,7 @@
 #   uv pip compile requirements.in --universal --python-version 3.14 --generate-hashes -o requirements.txt
 # Vercel installs requirements.txt; never add pyproject.toml (Vercel reads it as the dependency manifest).
 fastapi==0.162.5
-uvicorn==0.54.0
+uvicorn==0.55.0
 httpx==0.28.1
 python-dotenv==1.2.4
 connectrpc==0.13.0
